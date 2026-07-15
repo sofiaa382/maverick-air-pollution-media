@@ -16,6 +16,7 @@ This repository contains production-ready SQL scripts designed to clean, segment
 
 ## Strategic Takeaways from the Data
 The execution of these queries translated raw unstructured media tracking data into a clear commercial blueprint:
+
 **Targeting Efficiency Over Volume**
 Avoided high-volume/low-return domains (like liputan6.com) in favor of high-interaction anomalies like kompas.com.
 
